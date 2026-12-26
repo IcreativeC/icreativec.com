@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>An automation you can leave | Infinite Creative Creations</title>
+  <meta name="description" content="What has to be built into an automation before it runs with nobody watching, and four questions to ask before you trust one.">
+  <meta property="og:title" content="An automation you can leave">
+  <meta property="og:description" content="What has to be built into an automation before it runs with nobody watching, and four questions to ask before you trust one.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://icreativec.com/insights/an-automation-you-can-leave/">
+  <meta property="og:site_name" content="Infinite Creative Creations">
+  <link rel="canonical" href="https://icreativec.com/insights/an-automation-you-can-leave/">
+  <link rel="alternate" type="application/atom+xml" title="Infinite Creative Creations: Insights" href="/feed.xml">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/desk.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="site-head">
+    <div class="bar">
+      <a href="/" class="logo" aria-label="Infinite Creative Creations, home"><img src="/assets/icc-logo-header.png" alt="Infinite Creative Creations" width="953" height="263"></a>
+      <nav aria-label="Main">
+        <a class="nav-link wide" href="/#systems">Systems</a>
+        <a class="nav-link wide" href="/#proof">Proof</a>
+        <a class="nav-link wide" href="/#how">How it works</a>
+        <a class="nav-link" href="/insights/">Insights</a>
+        <a class="btn" href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="column">
+      <p class="crumb"><a href="/insights/">Insights</a></p>
+      <h1>An automation you can leave</h1>
+      <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
+      <div class="prose">
+<p>Most automations are judged on the day they are set up. Someone runs it by hand, it works, and it goes on a schedule. The question that matters to a business comes later, at three in the morning, when it breaks and nobody is there. An automation you have to keep checking has not given you the time back. It has moved the work.</p>
+<p>We build for the night it breaks. One rule sits at the top of how we work: an automation that runs on its own needs a line that says how each run ended, and something that reads that line. &quot;It worked when I ran it by hand&quot; is not evidence that the scheduled run works.</p>
+<h2>What breaks is usually the reading</h2>
+<p>The failures that cost us most were rarely the job itself. They were the part that was supposed to notice.</p>
+<p>In one case a daily backup was cut off partway through on several runs. The checker looked at whether the job&#39;s log file was fresh and had no failure line in it. A run cut off halfway leaves exactly that, so every check passed. In another, a reporting step kept failing, but a setting meant to keep it from blocking other work also made it report success. Every signal read green. The owner found out by asking.</p>
+<p>Neither was a broken job. Both were a reader that could not tell &quot;finished&quot; from &quot;stopped&quot;.</p>
+<h2>What we build in before it runs alone</h2>
+<p><strong>One line per run that says how it ended.</strong> The job writes a finished line only when it reached its own end, and a failure line when it did not. The checker looks for that finished line, not for a recent file. If the job is killed before it can write anything, its next run notices that the last line never finished and records the failure itself.</p>
+<p><strong>Something named that reads the line.</strong> Turning alerts on is half a system. An alert that lands in a mailbox nobody is assigned to read is a mailbox, not monitoring. Before a job runs unattended, we name what reads its line and where a bad result goes.</p>
+<p><strong>A run that stops when it is unsure.</strong> A job that hits a short network drop before it has changed anything tries again, a few times, with waits. Once it has started writing, it never retries on its own, because a second attempt could repeat half a change. And when a scheduled run cannot tell whether a step is safe, it writes down what it would do and waits for a person. Holding the work is the correct outcome, not a failure.</p>
+<p><strong>A way back.</strong> Work done with nobody watching lands as held work on a separate branch, merged once it is checked, so a bad run can be thrown away. Before any step that could leave a computer unable to start or be reached, the way back in is written down first, as plain steps, and kept somewhere other than the computer being changed. The one moment a machine cannot explain itself is the moment after it fails.</p>
+<h2>Test it with the person removed</h2>
+<p>There is one more thing we learned to check. When a person watches an automation, they quietly do jobs nobody wrote down: they carry messages, recognise who is asking, open a sheet to confirm an answer. We once had a channel that answered messages well while we watched it. Every answer had come from the session we were watching; the scheduled part had never fetched the channel at all.</p>
+<p>So the last test is to switch the person off and run it for real, then read the line the unattended run wrote. If that line is missing, the automation is not finished.</p>
+<h2>Four questions before you leave one alone</h2>
+<p>Whether we build it or someone else does, these are the questions worth asking of any automation you plan to stop watching:</p>
+<ol>
+<li>When it fails, what does it write, and does a run cut off halfway write anything at all?</li>
+<li>What reads that line, and where does a bad result go?</li>
+<li>What does it do when it is unsure: stop and ask, or carry on?</li>
+<li>If a run does damage, how is it undone?</li>
+</ol>
+<p>An automation that has a plain answer to all four is one you can leave. One that does not is still asking for your attention, whatever the schedule says.</p>
+      </div>
+      <p class="end"><a class="btn btn-large" href="/#contact">Start a conversation</a></p>
+    </article>
+  </main>
+  <footer class="site-foot">
+    <div class="ribbon-band" aria-hidden="true"><span style="background:#8A198A"></span><span style="background:#4757AF"></span><span style="background:#72BFDE"></span><span style="background:#33AA40"></span><span style="background:#EC2323"></span><span style="background:#F28C22"></span><span style="background:#F1F13A"></span></div>
+    <div class="bar">
+      <p>© 2026 Infinite Creative Creations</p>
+      <p class="wordmark-sub">Digital Media Design &amp; Production</p>
+    </div>
+  </footer>
+</body>
+</html>

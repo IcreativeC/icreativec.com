@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Infinite Creative Creations: Insights</title>
+  <id>https://icreativec.com/insights/</id>
+  <link href="https://icreativec.com/insights/"/>
+  <link rel="self" href="https://icreativec.com/feed.xml"/>
+  <updated>2026-12-25T00:00:00-10:00</updated>
+  <author><name>Infinite Creative Creations</name></author>
+  <entry>
+    <title>An automation you can leave</title>
+    <id>https://icreativec.com/insights/an-automation-you-can-leave/</id>
+    <link href="https://icreativec.com/insights/an-automation-you-can-leave/"/>
+    <published>2026-12-25T00:00:00-10:00</published>
+    <updated>2026-12-25T00:00:00-10:00</updated>
+    <summary>What has to be built into an automation before it runs with nobody watching, and four questions to ask before you trust one.</summary>
+  </entry>
+</feed>
