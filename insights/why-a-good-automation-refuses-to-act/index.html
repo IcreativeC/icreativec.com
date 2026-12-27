@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why a good automation refuses to act | Infinite Creative Creations</title>
+  <meta name="description" content="A job that stops and waits for a person is often the system working, and here is a rule for deciding which jobs should wait.">
+  <meta property="og:title" content="Why a good automation refuses to act">
+  <meta property="og:description" content="A job that stops and waits for a person is often the system working, and here is a rule for deciding which jobs should wait.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://icreativec.com/insights/why-a-good-automation-refuses-to-act/">
+  <meta property="og:site_name" content="Infinite Creative Creations">
+  <link rel="canonical" href="https://icreativec.com/insights/why-a-good-automation-refuses-to-act/">
+  <link rel="alternate" type="application/atom+xml" title="Infinite Creative Creations: Insights" href="/feed.xml">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/desk.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="site-head">
+    <div class="bar">
+      <a href="/" class="logo" aria-label="Infinite Creative Creations, home"><img src="/assets/icc-logo-header.png" alt="Infinite Creative Creations" width="953" height="263"></a>
+      <nav aria-label="Main">
+        <a class="nav-link wide" href="/#systems">Systems</a>
+        <a class="nav-link wide" href="/#proof">Proof</a>
+        <a class="nav-link wide" href="/#how">How it works</a>
+        <a class="nav-link" href="/insights/">Insights</a>
+        <a class="btn" href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="column">
+      <p class="crumb"><a href="/insights/">Insights</a></p>
+      <h1>Why a good automation refuses to act</h1>
+      <p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+      <div class="prose">
+<p>When people picture an automation going wrong, they picture it stopping. The failure that costs a business more is the one that keeps going. A job that halts at the first problem has done one bad run and told you so. A job that carries on past the problem writes plausible, wrong results into your records, and each run&#39;s output agrees with the last.</p>
+<p>So we build automations that refuse to act when they should not, and we count a held item as the system doing its job.</p>
+<h2>The run that should have stopped</h2>
+<p>One of our scheduled jobs sent a batch of items to an outside service for scoring each day. One day the service turned down every request. The job had been built so that one failing source would never sink a whole run, which is a sensible goal. It finished, wrote a healthy log, filled its sheet with a neutral score for every item and reported success. Every signal was green. Only the values were made up.</p>
+<p>A crash would have cost one run and announced itself. This one wrote confident, wrong data into the record, and it was caught only because a person read the log of a run that every automatic check had already passed. The fix was not to make the job more fragile. It was to make a degraded run say so, in words a reader cannot mistake for a good run, and to stop treating &quot;it finished&quot; as proof that the data it produced is right.</p>
+<h2>What a held item looks like</h2>
+<p>Our scheduled jobs work through a task list on their own, with nobody watching. Every task on it is one of two kinds: work the scheduled run may do alone, and work that waits for a working session with a person. When a run reaches the second kind, it does not try. It writes the plan instead, the exact steps a person would take, puts it on the task, and marks the task as waiting.</p>
+<p>A good hold is a short note a person can act on from a phone:</p>
+<ul>
+<li>what to do, in plain words</li>
+<li>where it is done: which computer, which website, which sheet</li>
+<li>how many minutes it takes</li>
+<li>what it unblocks once it is done</li>
+<li>a deadline, only if there is a real one</li>
+</ul>
+<p>When the hold is a decision, it comes with the recommended answer first and only a few alternatives, so the answer can be a single tap. The run does not sit and wait for it. It records the question and ends, and the answer reaches the next scheduled run.</p>
+<h2>Holding is not the same as being safe</h2>
+<p>Held work has its own way of failing. Ours once piled up faster than anyone merged it. While the computer that merged it was switched off, finished work sat unseen, and later runs kept picking up tasks an earlier run had already done, because they could not see that work. Output that needs a person to land it is output nobody sees while that person is away. A hold with no reader is just a slower silence.</p>
+<p>We gave held work a way back to the record, and a brake: when enough of it is waiting, the scheduled runs stop adding to the pile and take only work that can finish on its own. A hold is only the system working if somebody is going to read it.</p>
+<h2>A rule for which jobs should wait for a person</h2>
+<p>Before you let any job run alone, ask one question of each thing it does: if this goes wrong at three in the morning, can it be put back the way it was before anyone outside the business notices? If yes, let the job do it alone. If no, it waits for a person.</p>
+<p>In practice, these always wait:</p>
+<ol>
+<li>Anything that spends or moves money.</li>
+<li>Anything that speaks for you outside the business: a message, a post, an email, a page going live.</li>
+<li>Anything that deletes, or cannot be undone.</li>
+<li>Anything that changes when the job runs or what it is allowed to do.</li>
+<li>Anything the job cannot place in either group. If it is unsure, it waits.</li>
+</ol>
+<p>Everything else, such as drafting, checking, sorting and updating its own notes, can run alone, as long as each run leaves a line that says how it ended.</p>
+<p>The fifth rule matters most. A job left to settle its own unclear cases will settle them in favour of carrying on, because carrying on is what it was built to do. Ours is told the opposite, in plain words, and when it holds, that is the outcome we designed for, not a fault to fix.</p>
+      </div>
+      <p class="end"><a class="btn btn-large" href="/#contact">Start a conversation</a></p>
+    </article>
+  </main>
+  <footer class="site-foot">
+    <div class="ribbon-band" aria-hidden="true"><span style="background:#8A198A"></span><span style="background:#4757AF"></span><span style="background:#72BFDE"></span><span style="background:#33AA40"></span><span style="background:#EC2323"></span><span style="background:#F28C22"></span><span style="background:#F1F13A"></span></div>
+    <div class="bar">
+      <p>© 2026 Infinite Creative Creations</p>
+      <p class="wordmark-sub">Digital Media Design &amp; Production</p>
+    </div>
+  </footer>
+</body>
+</html>

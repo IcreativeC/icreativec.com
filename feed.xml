@@ -4,8 +4,16 @@
   <id>https://icreativec.com/insights/</id>
   <link href="https://icreativec.com/insights/"/>
   <link rel="self" href="https://icreativec.com/feed.xml"/>
-  <updated>2026-12-25T00:00:00-10:00</updated>
+  <updated>2026-12-26T00:00:00-10:00</updated>
   <author><name>Infinite Creative Creations</name></author>
+  <entry>
+    <title>Why a good automation refuses to act</title>
+    <id>https://icreativec.com/insights/why-a-good-automation-refuses-to-act/</id>
+    <link href="https://icreativec.com/insights/why-a-good-automation-refuses-to-act/"/>
+    <published>2026-12-26T00:00:00-10:00</published>
+    <updated>2026-12-26T00:00:00-10:00</updated>
+    <summary>A job that stops and waits for a person is often the system working, and here is a rule for deciding which jobs should wait.</summary>
+  </entry>
   <entry>
     <title>An automation you can leave</title>
     <id>https://icreativec.com/insights/an-automation-you-can-leave/</id>
